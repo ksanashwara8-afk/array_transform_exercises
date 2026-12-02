@@ -4,7 +4,6 @@ const students = [
     { name: "Rahul", marks: [85, 90, 95] },
     { name: "Neha", marks: [45, 50, 55] },
 ];
-const sum = (num1, num2) => num1 + num2;
 
 const result = students
     .map((student) => ({
